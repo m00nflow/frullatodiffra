@@ -172,6 +172,10 @@ a[role="button"]:not(ul.icons-component a):hover {
 #recensioni-section a[href$='#la-lezione']::before {
   content: 'Stefano Mordini | 2025';
 }
+/* Man and Witch: The Dance of a Thousand Steps */
+#recensioni-section a[href$='#man-and-witch-the-dance-of-a-thousand-steps']::before {
+  content: 'Michael Hines | 2024';
+}
 /* Mrs Doubtfire */
 #recensioni-section a[href$='#mrs-doubtfire']::before {
   content: 'Chris Columbus | 1993';
