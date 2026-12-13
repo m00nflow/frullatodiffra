@@ -144,6 +144,10 @@ a[role="button"]:not(ul.icons-component a):hover {
 #recensioni-section a[href$='#dragon-trainer']::before {
   content: 'Dean DeBlois | 2025';
 }
+/* Dune Part Three */
+#recensioni-section a[href$='#dune-part-three']::before {
+  content: 'Denis Villeneuve | 2026';
+}
 /* Eyes Wide Shut */
 #recensioni-section a[href$='#eyes-wide-shut']::before {
   content: 'Stanley Kubrick | 1999';
